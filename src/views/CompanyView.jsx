@@ -35,6 +35,7 @@ const CompanyView = () => {
     { title: "Manage Routes", link: "/manage-routes", Icon: Map },
     { title: "Reports", link: "/reports", Icon: BarChart },
     { title: "Company Profile", link: "/company", Icon: Briefcase },
+     { title: "DRRRRR", link: "/passenger", Icon: Briefcase },
   ];
 
   return (
@@ -61,6 +62,8 @@ const CompanyView = () => {
             Company Dashboard
           </h1>
         </header>
+
+        
 
         {/* Main Content */}
         <div className="p-8 space-y-8">

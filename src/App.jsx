@@ -56,6 +56,7 @@ function App() {
             <Route path="/admin" element={<AdminView />} />
             <Route path="/driver" element={<DriverView />} />
             <Route path="/passenger" element={<PassengerView />} />
+            
 
             {/* Company pages as direct routes */}
             <Route path="/add-drivers" element={<AddDriverForm />} />
